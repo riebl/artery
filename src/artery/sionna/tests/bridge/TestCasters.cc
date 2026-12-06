@@ -1,4 +1,4 @@
-// for ref.
+// Include nanobind first so nanobind::ref is available to all subsequent headers.
 // clang-format off
 #include <nanobind/nanobind.h>
 // clang-format on

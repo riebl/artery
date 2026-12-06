@@ -23,6 +23,3 @@
 [submodule "extern/robin-map"]
 	path = extern/robin-map
 	url = https://github.com/Tessil/robin-map
-[submodule "extern/backward-cpp"]
-	path = extern/backward-cpp
-	url = https://github.com/bombela/backward-cpp

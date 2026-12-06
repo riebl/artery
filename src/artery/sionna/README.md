@@ -10,3 +10,6 @@ Then, configure project as usual with `WITH_SIONNA` set to `ON`. This will:
 - enable additional projects from `extern/`
 - finally, add sionna to project build
 
+## Example scenario
+
+See the [Sionna scenario](../../../scenarios/sionna/README.md) for data sources and attribution.

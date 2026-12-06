@@ -29,7 +29,6 @@ function(add_sionna_test target)
     target_link_libraries(${target}
         PRIVATE
             GTest::gtest
-            Backward::Backward
     )
 
     set_target_properties(${target}

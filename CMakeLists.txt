@@ -30,7 +30,6 @@ option(WITH_TRANSFUSION "Build Artery with transfusion feature" OFF)
 option(WITH_SIONNA "Build Artery with Sionna integration" OFF)
 
 # Miscellaneous stuff, does not affect functionality directly.
-option(WITH_PRETTY_BACKTRACE_PRINTING "Print backtraces nicely on errors" ON)
 option(WITH_SCENARIOS "Build Artery with scenarios" ON)
 option(VSCODE_LAUNCH_INTEGRATION "Generate VS Code configuration for debugging Artery (requires debug build)" OFF)
 

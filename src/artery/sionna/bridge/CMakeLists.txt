@@ -71,7 +71,6 @@ foreach(_mode IN ITEMS ${SIONNA_BRIDGE_COMPILATION_MODES})
                 tsl::robin_map
                 Python::Python
                 sionna-compilation-flags
-                Backward::Backward
         )
 
     target_compile_options(${_target}
