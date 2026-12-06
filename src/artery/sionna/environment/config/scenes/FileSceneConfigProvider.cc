@@ -34,7 +34,7 @@ void FileSceneConfigProvider::initialize()
 {
     auto path = mitsuba::fs::path(par("scenePath").stringValue());
 
-    mitsuba::parser::ParserConfig cfg{VariantName::name};
+    mitsuba::parser::ParserConfig cfg {VariantName::name};
     cfg.merge_meshes = par("mergeMeshes").boolValue();
     cfg.merge_equivalent = par("mergeEquivalent").boolValue();
 
@@ -52,7 +52,7 @@ mitsuba::ref<mi::Scene> FileSceneConfigProvider::getSceneConfig()
     if (path_.empty()) {
         auto path = mitsuba::fs::path(par("scenePath").stringValue());
 
-        mitsuba::parser::ParserConfig cfg{VariantName::name};
+        mitsuba::parser::ParserConfig cfg {VariantName::name};
         cfg.merge_meshes = par("mergeMeshes").boolValue();
         cfg.merge_equivalent = par("mergeEquivalent").boolValue();
 

@@ -220,7 +220,7 @@ namespace literals
 // Construct the key with convenient literal.
 constexpr Kwargs::Key operator""_a(const char* key, std::size_t /* size */)
 {
-    return Kwargs::Key{.key = key};
+    return Kwargs::Key {.key = key};
 }
 
 }  // namespace literals

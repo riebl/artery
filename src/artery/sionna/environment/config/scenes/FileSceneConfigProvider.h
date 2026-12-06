@@ -23,7 +23,7 @@ public:
 
 private:
     mitsuba::fs::path path_;
-    mitsuba::parser::ParserConfig config_{VariantName::name};
+    mitsuba::parser::ParserConfig config_ {VariantName::name};
 };
 
 }  // namespace artery::sionna
