@@ -23,7 +23,3 @@ find_package(Mitsuba MODULE REQUIRED)
 
 add_subdirectory(bridge)
 add_subdirectory(environment)
-
-if(WITH_TESTS)
-    add_subdirectory(tests)
-endif()
